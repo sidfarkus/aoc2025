@@ -1,5 +1,5 @@
 (ns advent-of-code.day-02
-  (:require [advent-of-code.util :refer [supersplit tap]]))
+  (:require [advent-of-code.util :refer [supersplit]]))
 
 (defn half-filter [num] (apply = (split-at (quot (count (str num)) 2) (str num))))
 (defn multi-filter [num]
